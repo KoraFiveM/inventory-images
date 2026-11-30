@@ -48,3 +48,7 @@ At runtime Kora loads item art from `kora_inventory/images/` (`nui://kora_invent
 which holds the same files as `inventory/` here. This repository remains the upload and CDN
 source (website uploads and `cdn.koraframe.work` read from it), so keep both in step until the
 CDN and the upload flow point at `kora_inventory`. New art is WebP.
+
+## Licence: third-party assets, licence not yet confirmed for redistribution
+
+The artwork in this repository is not Kora-authored code and no licence file is present. Redistribution rights are not yet confirmed; do not assume any open licence applies.
