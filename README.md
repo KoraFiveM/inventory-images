@@ -41,3 +41,10 @@ ever disagree, the check wins and this file is wrong. Please open an issue.
 ## Browsing
 
 Open the [`inventory/`](./inventory) folder. GitHub shows a preview for each file.
+
+## Relationship to kora_inventory
+
+At runtime Kora loads item art from `kora_inventory/images/` (`nui://kora_inventory/images/<file>`),
+which holds the same files as `inventory/` here. This repository remains the upload and CDN
+source (website uploads and `cdn.koraframe.work` read from it), so keep both in step until the
+CDN and the upload flow point at `kora_inventory`. New art is WebP.
